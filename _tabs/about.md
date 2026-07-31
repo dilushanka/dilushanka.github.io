@@ -4,13 +4,4 @@ icon: fas fa-info-circle
 order: 4
 ---
 
-**I'm CHATHURA DILUSHANKA. Thank you for coming to my Website.**
-
-Share කරල යාලුවන්ටත් කියන්න..
-
-=========Find Me; https://dilu.helalk.com/=======
-
-We're just facilitators and doing this for recreation/hobby. You can use it for evaluation purposes ONLY
-For Feedback: info@helalk.com
-
-Please Support Us By Sharing Posts For See Live Blog 
+මගෙ නම දිලුශංක. මම මොබයිල් රෙපෙයාර් ෆීල්ඩ් එකේ දැනට අවුරුදු 5+ ඉදන් වැඩ කරනව. ඉතින් මේක මගෙ Blog එක. මම මේකෙ මට ආපු සහ මම රෙපෙයාර් කරපු Device වල මම කරපු Fix සහ Tecnicle details ගැන සටහන් කරනව. මොකද ඒකෙන් ඒ දේවල් මට මතක් කරගැනීමට සහ ඔයාලටත් ඒ වගේ Device එකක් ආවොත් පහසුවෙන් රෙපෙයාර් එක කරගන්න. එහෙනම් හැමෝටම සුභ දවසක්
