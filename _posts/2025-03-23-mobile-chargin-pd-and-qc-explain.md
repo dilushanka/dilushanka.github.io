@@ -8,6 +8,8 @@ description: >-
 image: /assets/img/posts/Qc-and-PD.png
 categories: [blog]
 tags: [dilushanka mobile, Qc and PD, Mobile chargin section]
+redirect_from:
+  - /posts/Mobile_Chargin_PD_and_QC_Explain/
 ---
 
 **Power Delivery (PD) vs. Quick Charge (QC): What’s the Difference?**

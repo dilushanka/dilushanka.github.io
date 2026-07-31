@@ -7,6 +7,8 @@ description: >-
   microsoldering tips, and phone repair resources in Sri Lanka.
 categories: [blog]
 tags: [dilushanka mobile, first post]
+redirect_from:
+  - /posts/Hello_world/
 ---
 
 # Welcome dilushanka.github.io

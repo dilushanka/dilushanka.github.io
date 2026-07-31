@@ -8,6 +8,8 @@ description: >-
 image: /assets/img/posts/display-price-homepage.png
 categories: [Tool]
 tags: [display price, Replacement Display price lanka]
+redirect_from:
+  - /posts/Mobile_display_average_price_in_lanka/
 ---
 
 # Tool

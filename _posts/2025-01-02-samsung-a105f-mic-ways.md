@@ -8,6 +8,8 @@ description: >-
 image: /assets/img/posts/galaxy-a105F-audio-sub.png
 categories: [Repair]
 tags: [Samsung A105F, Mic lines, mic diagnose, mic not work, samsung]
+redirect_from:
+  - /posts/Samsung_A105F_mic_ways/
 ---
 
 # Samsung A10 Mic repair
