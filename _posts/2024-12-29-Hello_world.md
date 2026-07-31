@@ -1,7 +1,10 @@
 ---
 layout: post
 title:  "Welcome to Dilushanka"
-date: 29-12-2024
+date: 2024-12-29
+description: >-
+  Hello world! Welcome to the Dilushanka blog covering mobile repair guides,
+  microsoldering tips, and phone repair resources in Sri Lanka.
 categories: [blog]
 tags: [dilushanka mobile, first post]
 ---

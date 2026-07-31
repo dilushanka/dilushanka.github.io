@@ -1,7 +1,11 @@
 ---
 layout: post
 title:  "Samsung A105f Mic ways and diagnose"
-date: 01-01-2025
+date: 2025-01-02
+description: >-
+  Step-by-step guide to diagnose and fix a non-working microphone on a Samsung
+  A105F (Galaxy A10), including SMD mic ways, diode readings, and rework tips.
+image: /assets/img/posts/galaxy-a105F-audio-sub.png
 categories: [Repair]
 tags: [Samsung A105F, Mic lines, mic diagnose, mic not work, samsung]
 ---
@@ -20,7 +24,7 @@ In my case the sub-board mic is faulty. So I disassembled it and got the board o
 I checked those pads on the connecter pin (image below). I put my multimeter red probe into GND ( SMD mic Plate ) and measured the value in the black probe. First, check Main_mic_P Pin and get OL. After I check Main_Mic_bias_2P8 and get the diode value.
 but it is an abnormal value without the main board. because this SMD mic has two different diode values in those pins. but I get OL. so I decide to change Mic. If you need to diagnose further away i Put details below.
 
-![samsung a10f sub board mic ways](assets/img/posts/galaxy-a105F-audio-sub.png)
+![Samsung A105F sub-board microphone line ways](assets/img/posts/galaxy-a105F-audio-sub.png)
 
 ## FIX
 
@@ -37,5 +41,5 @@ Remove the back plate turn on the mobile and make the call. Now measure the volt
 
 ## Note
 This mobile has a series capacitor before the PM IC so you cannot see the diode value in the mic positive line. This works on you connect the board to the main board and measure the diode value in the mic line.
-![samsung a10f sub board mic ways](assets/img/posts/Mic%20line%20serise.png)
+![Series capacitor on the mic line circuit diagram](assets/img/posts/mic-line-serise.png)
 
